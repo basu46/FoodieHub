@@ -1,0 +1,12 @@
+com\fooddelivery\entity\UserEntityMappingTest.class
+com\fooddelivery\service\UserServiceTest$StubUserRepository.class
+com\fooddelivery\service\UserServiceTest$StubPasswordEncoder.class
+com\fooddelivery\service\UserServiceTest$RecordingEmailService.class
+com\fooddelivery\template\OrderConfirmationTemplateTest.class
+com\fooddelivery\config\ApplicationPropertiesTest.class
+com\fooddelivery\MenuSeedDataTest.class
+com\fooddelivery\security\AdminSecurityTest.class
+com\fooddelivery\service\UserServiceTest.class
+com\fooddelivery\repository\FoodItemRepositoryTest.class
+com\fooddelivery\repository\OrderRepositoryTest.class
+com\fooddelivery\SecurityConfigTest.class

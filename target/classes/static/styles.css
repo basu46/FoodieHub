@@ -1,0 +1,43 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fffaf7;
+    color: #222;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #ff4d4d, #ff7a1a);
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #fff3e8 0%, #ffe1cc 100%);
+}
+
+.hero-card {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+}
+
+.pill {
+    background: #fff5ef;
+    color: #d9480f;
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.food-card:hover, .cart-card:hover {
+    transform: translateY(-4px);
+    transition: 0.2s ease;
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+.quantity-input {
+    width: 70px;
+}

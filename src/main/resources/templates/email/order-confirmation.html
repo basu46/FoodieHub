@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieHub - Your Order is Confirmed!</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            color: #333333;
+        }
+
+        .email-container {
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .header {
+            background-color: #ff4757;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            color: #ffffff;
+            margin: 0;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .greeting {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .card {
+            background-color: #f8f9fa;
+            border: 1px solid #eeeeee;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        h3 {
+            margin-top: 0;
+            color: #ff4757;
+            font-size: 16px;
+            border-bottom: 2px solid #ff4757;
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            padding: 10px 0;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        th {
+            text-align: left;
+            color: #666;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .total-row td {
+            border-bottom: none;
+            padding-top: 15px;
+        }
+
+        .status-timeline {
+            margin: 20px 0;
+        }
+
+        .status-step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .status-icon {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: #e9ecef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 16px;
+        }
+
+        .status-icon.active {
+            background-color: #2ed573;
+            color: white;
+        }
+
+        .footer {
+            background-color: #34495e;
+            color: #ffffff;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .footer p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        .support-info {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+            display: inline-block;
+            margin: 15px 0;
+        }
+
+        .support-info a {
+            color: #ff4757;
+            text-decoration: none;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="email-container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🍽️ FoodieHub</h1>
+            <p style="color: rgba(255,255,255,0.9); margin-top: 10px; font-size: 16px;">Your Order is Confirmed!</p>
+        </div>
+
+        <!-- Body -->
+        <div class="content">
+            <p class="greeting">Hello <span th:text="${customerName}">Customer</span>,</p>
+            <p style="line-height: 1.6; color: #555;">Thank you for ordering from FoodieHub. <br>Your order has been
+                confirmed successfully and is now being prepared.</p>
+
+            <!-- Order Details -->
+            <div class="card">
+                <h3>Order Details</h3>
+                <p><strong>Order ID:</strong> #<span th:text="${orderId}"></span></p>
+                <p><strong>Order Date:</strong> <span th:text="${orderDate}"></span></p>
+                <p><strong>Payment Method:</strong> Cash / Online</p>
+                <p><strong>Estimated Delivery Time:</strong> <span th:text="${estimatedDelivery}">30–45 Minutes</span>
+                </p>
+            </div>
+
+            <!-- Items -->
+            <div class="card">
+                <h3>Ordered Items</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Food Name</th>
+                            <th>Qty</th>
+                            <th style="text-align: right;">Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr th:each="line : ${orderLines}">
+                            <td style="font-weight: 600;" th:text="${line.name()}">Item Name</td>
+                            <td class="text-center" th:text="${line.quantity()}">1</td>
+                            <td style="text-align: right; color: #ff4757; font-weight: 600;"
+                                th:text="'₹' + ${line.lineTotal()}">₹0.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div style="margin-top: 20px;">
+                    <table style="width: 100%;">
+                        <tr>
+                            <td style="color:#666; border:none; padding:5px 0;">Subtotal</td>
+                            <td style="text-align:right; border:none; padding:5px 0;" th:text="'₹' + ${totalAmount}">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="color:#666; border:none; padding:5px 0;">GST</td>
+                            <td style="text-align:right; border:none; padding:5px 0;">Included</td>
+                        </tr>
+                        <tr>
+                            <td style="color:#666; border:none; padding:5px 0;">Delivery Charge</td>
+                            <td style="text-align:right; color:#2ed573; font-weight:600; border:none; padding:5px 0;">
+                                FREE</td>
+                        </tr>
+                        <tr class="total-row">
+                            <td style="font-size: 18px; font-weight: 700;">Grand Total</td>
+                            <td style="text-align: right; font-size: 18px; font-weight: 700; color: #ff4757;"
+                                th:text="'₹' + ${totalAmount}"></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Address and Status -->
+            <div class="card">
+                <h3>Delivery Address</h3>
+                <p style="margin: 0 0 5px 0; font-weight: 600;" th:text="${customerName}"></p>
+                <p style="margin: 0; color: #555; line-height: 1.5;" th:text="${deliveryAddress}">Address hidden</p>
+            </div>
+
+            <div class="card">
+                <h3>Order Status</h3>
+                <div class="status-timeline">
+                    <div class="status-step">
+                        <div class="status-icon active">✅</div>
+                        <div style="font-weight: 600; color: #333;">Order Confirmed</div>
+                    </div>
+                    <div class="status-step">
+                        <div class="status-icon">👨‍🍳</div>
+                        <div style="color: #666;">Preparing</div>
+                    </div>
+                    <div class="status-step">
+                        <div class="status-icon">🛵</div>
+                        <div style="color: #666;">Out for Delivery</div>
+                    </div>
+                    <div class="status-step">
+                        <div class="status-icon">🏠</div>
+                        <div style="color: #666;">Delivered</div>
+                    </div>
+                </div>
+                <p
+                    style="font-size: 13px; color: #888; margin-top: 15px; border-top: 1px solid #ddd; padding-top: 15px;">
+                    Track your live order updates using the <strong>"Order History"</strong> page on the FoodieHub app.
+                </p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <h4 style="margin-top: 0;">Need help?</h4>
+            <div class="support-info">
+                <p>📞 Customer Support: <a href="mailto:support@foodiehub.com">support@foodiehub.com</a></p>
+                <p>☎ <a href="tel:+919876543210">+91-9876543210</a></p>
+            </div>
+            <p style="margin-top: 20px;">Thank you for choosing FoodieHub.<br>Enjoy your meal! 😋</p>
+            <p style="opacity: 0.5; margin-top: 20px; font-size: 12px;">© 2026 FoodieHub. All rights reserved.</p>
+        </div>
+    </div>
+
+</body>
+
+</html>

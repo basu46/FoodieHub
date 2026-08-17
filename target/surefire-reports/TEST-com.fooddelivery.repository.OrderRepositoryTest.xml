@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.fooddelivery.repository.OrderRepositoryTest" time="4.113" tests="3" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Basavaraj\OneDrive\Desktop\Food Delivery\target\test-classes;C:\Users\Basavaraj\OneDrive\Desktop\Food Delivery\target\classes;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.2.5\spring-boot-starter-web-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter\3.2.5\spring-boot-starter-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot\3.2.5\spring-boot-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.2.5\spring-boot-autoconfigure-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.2.5\spring-boot-starter-logging-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\ch\qos\logback\logback-classic\1.4.14\logback-classic-1.4.14.jar;C:\Users\Basavaraj\.m2\repository\ch\qos\logback\logback-core\1.4.14\logback-core-1.4.14.jar;C:\Users\Basavaraj\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar;C:\Users\Basavaraj\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\Basavaraj\.m2\repository\org\slf4j\jul-to-slf4j\2.0.13\jul-to-slf4j-2.0.13.jar;C:\Users\Basavaraj\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\Basavaraj\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.2.5\spring-boot-starter-json-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.4\jackson-databind-2.15.4.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.4\jackson-annotations-2.15.4.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.4\jackson-core-2.15.4.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.4\jackson-datatype-jdk8-2.15.4.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.4\jackson-datatype-jsr310-2.15.4.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.4\jackson-module-parameter-names-2.15.4.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.5\spring-boot-starter-tomcat-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.20\tomcat-embed-core-10.1.20.jar;C:\Users\Basavaraj\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.20\tomcat-embed-websocket-10.1.20.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-web\6.1.6\spring-web-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-beans\6.1.6\spring-beans-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\io\micrometer\micrometer-observation\1.12.5\micrometer-observation-1.12.5.jar;C:\Users\Basavaraj\.m2\repository\io\micrometer\micrometer-commons\1.12.5\micrometer-commons-1.12.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-webmvc\6.1.6\spring-webmvc-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-context\6.1.6\spring-context-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-expression\6.1.6\spring-expression-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-thymeleaf\3.2.5\spring-boot-starter-thymeleaf-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\thymeleaf\thymeleaf-spring6\3.1.2.RELEASE\thymeleaf-spring6-3.1.2.RELEASE.jar;C:\Users\Basavaraj\.m2\repository\org\thymeleaf\thymeleaf\3.1.2.RELEASE\thymeleaf-3.1.2.RELEASE.jar;C:\Users\Basavaraj\.m2\repository\org\attoparser\attoparser\2.0.7.RELEASE\attoparser-2.0.7.RELEASE.jar;C:\Users\Basavaraj\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\Basavaraj\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\3.2.5\spring-boot-starter-data-jpa-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-aop\3.2.5\spring-boot-starter-aop-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\aspectj\aspectjweaver\1.9.22\aspectjweaver-1.9.22.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.2.5\spring-boot-starter-jdbc-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\com\zaxxer\HikariCP\5.0.1\HikariCP-5.0.1.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-jdbc\6.1.6\spring-jdbc-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\hibernate\orm\hibernate-core\6.4.4.Final\hibernate-core-6.4.4.Final.jar;C:\Users\Basavaraj\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\Basavaraj\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\Basavaraj\.m2\repository\org\jboss\logging\jboss-logging\3.5.3.Final\jboss-logging-3.5.3.Final.jar;C:\Users\Basavaraj\.m2\repository\org\hibernate\common\hibernate-commons-annotations\6.0.6.Final\hibernate-commons-annotations-6.0.6.Final.jar;C:\Users\Basavaraj\.m2\repository\io\smallrye\jandex\3.1.2\jandex-3.1.2.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\classmate\1.6.0\classmate-1.6.0.jar;C:\Users\Basavaraj\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.5\jaxb-runtime-4.0.5.jar;C:\Users\Basavaraj\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\Basavaraj\.m2\repository\org\glassfish\jaxb\txw2\4.0.5\txw2-4.0.5.jar;C:\Users\Basavaraj\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\Basavaraj\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\Basavaraj\.m2\repository\org\antlr\antlr4-runtime\4.13.0\antlr4-runtime-4.13.0.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\data\spring-data-jpa\3.2.5\spring-data-jpa-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\data\spring-data-commons\3.2.5\spring-data-commons-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-orm\6.1.6\spring-orm-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-tx\6.1.6\spring-tx-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-aspects\6.1.6\spring-aspects-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-validation\3.2.5\spring-boot-starter-validation-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.20\tomcat-embed-el-10.1.20.jar;C:\Users\Basavaraj\.m2\repository\org\hibernate\validator\hibernate-validator\8.0.1.Final\hibernate-validator-8.0.1.Final.jar;C:\Users\Basavaraj\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-security\3.2.5\spring-boot-starter-security-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-aop\6.1.6\spring-aop-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\security\spring-security-config\6.2.4\spring-security-config-6.2.4.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\security\spring-security-web\6.2.4\spring-security-web-6.2.4.jar;C:\Users\Basavaraj\.m2\repository\com\mysql\mysql-connector-j\8.3.0\mysql-connector-j-8.3.0.jar;C:\Users\Basavaraj\.m2\repository\com\h2database\h2\2.2.224\h2-2.2.224.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-mail\3.2.5\spring-boot-starter-mail-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-context-support\6.1.6\spring-context-support-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\eclipse\angus\jakarta.mail\2.0.3\jakarta.mail-2.0.3.jar;C:\Users\Basavaraj\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\Basavaraj\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-test\3.2.5\spring-boot-starter-test-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-test\3.2.5\spring-boot-test-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\3.2.5\spring-boot-test-autoconfigure-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\Basavaraj\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\Basavaraj\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\Basavaraj\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\Basavaraj\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\Basavaraj\.m2\repository\org\assertj\assertj-core\3.24.2\assertj-core-3.24.2.jar;C:\Users\Basavaraj\.m2\repository\org\awaitility\awaitility\4.2.1\awaitility-4.2.1.jar;C:\Users\Basavaraj\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Basavaraj\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\Basavaraj\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\Basavaraj\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Basavaraj\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\Basavaraj\.m2\repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;C:\Users\Basavaraj\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-core\6.1.6\spring-core-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-jcl\6.1.6\spring-jcl-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-test\6.1.6\spring-test-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;C:\Users\Basavaraj\.m2\repository\org\mockito\mockito-core\5.14.2\mockito-core-5.14.2.jar;C:\Users\Basavaraj\.m2\repository\net\bytebuddy\byte-buddy\1.14.13\byte-buddy-1.14.13.jar;C:\Users\Basavaraj\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.13\byte-buddy-agent-1.14.13.jar;C:\Users\Basavaraj\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\Basavaraj\.m2\repository\org\mockito\mockito-junit-jupiter\5.14.2\mockito-junit-jupiter-5.14.2.jar;C:\Users\Basavaraj\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Basavaraj\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Basavaraj\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\Basavaraj\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\security\spring-security-test\6.2.4\spring-security-test-6.2.4.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\security\spring-security-core\6.2.4\spring-security-core-6.2.4.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\security\spring-security-crypto\6.2.4\spring-security-crypto-6.2.4.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="org.jboss.logging.provider" value="slf4j"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-25.0.2\bin"/>
+    <property name="sun.java.command" value="C:\Users\Basavaraj\AppData\Local\Temp\surefire993670496362577887\surefirebooter-20260725124812104_3.jar C:\Users\Basavaraj\AppData\Local\Temp\surefire993670496362577887 2026-07-25T12-48-12_004-jvmRun1 surefire-20260725124812104_1tmp surefire_0-20260725124812104_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="OrderRepositoryTest"/>
+    <property name="surefire.test.class.path" value="C:\Users\Basavaraj\OneDrive\Desktop\Food Delivery\target\test-classes;C:\Users\Basavaraj\OneDrive\Desktop\Food Delivery\target\classes;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.2.5\spring-boot-starter-web-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter\3.2.5\spring-boot-starter-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot\3.2.5\spring-boot-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.2.5\spring-boot-autoconfigure-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.2.5\spring-boot-starter-logging-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\ch\qos\logback\logback-classic\1.4.14\logback-classic-1.4.14.jar;C:\Users\Basavaraj\.m2\repository\ch\qos\logback\logback-core\1.4.14\logback-core-1.4.14.jar;C:\Users\Basavaraj\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar;C:\Users\Basavaraj\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\Basavaraj\.m2\repository\org\slf4j\jul-to-slf4j\2.0.13\jul-to-slf4j-2.0.13.jar;C:\Users\Basavaraj\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\Basavaraj\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.2.5\spring-boot-starter-json-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.4\jackson-databind-2.15.4.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.4\jackson-annotations-2.15.4.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.4\jackson-core-2.15.4.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.4\jackson-datatype-jdk8-2.15.4.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.4\jackson-datatype-jsr310-2.15.4.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.4\jackson-module-parameter-names-2.15.4.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.5\spring-boot-starter-tomcat-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.20\tomcat-embed-core-10.1.20.jar;C:\Users\Basavaraj\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.20\tomcat-embed-websocket-10.1.20.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-web\6.1.6\spring-web-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-beans\6.1.6\spring-beans-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\io\micrometer\micrometer-observation\1.12.5\micrometer-observation-1.12.5.jar;C:\Users\Basavaraj\.m2\repository\io\micrometer\micrometer-commons\1.12.5\micrometer-commons-1.12.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-webmvc\6.1.6\spring-webmvc-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-context\6.1.6\spring-context-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-expression\6.1.6\spring-expression-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-thymeleaf\3.2.5\spring-boot-starter-thymeleaf-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\thymeleaf\thymeleaf-spring6\3.1.2.RELEASE\thymeleaf-spring6-3.1.2.RELEASE.jar;C:\Users\Basavaraj\.m2\repository\org\thymeleaf\thymeleaf\3.1.2.RELEASE\thymeleaf-3.1.2.RELEASE.jar;C:\Users\Basavaraj\.m2\repository\org\attoparser\attoparser\2.0.7.RELEASE\attoparser-2.0.7.RELEASE.jar;C:\Users\Basavaraj\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\Basavaraj\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\3.2.5\spring-boot-starter-data-jpa-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-aop\3.2.5\spring-boot-starter-aop-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\aspectj\aspectjweaver\1.9.22\aspectjweaver-1.9.22.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.2.5\spring-boot-starter-jdbc-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\com\zaxxer\HikariCP\5.0.1\HikariCP-5.0.1.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-jdbc\6.1.6\spring-jdbc-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\hibernate\orm\hibernate-core\6.4.4.Final\hibernate-core-6.4.4.Final.jar;C:\Users\Basavaraj\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\Basavaraj\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\Basavaraj\.m2\repository\org\jboss\logging\jboss-logging\3.5.3.Final\jboss-logging-3.5.3.Final.jar;C:\Users\Basavaraj\.m2\repository\org\hibernate\common\hibernate-commons-annotations\6.0.6.Final\hibernate-commons-annotations-6.0.6.Final.jar;C:\Users\Basavaraj\.m2\repository\io\smallrye\jandex\3.1.2\jandex-3.1.2.jar;C:\Users\Basavaraj\.m2\repository\com\fasterxml\classmate\1.6.0\classmate-1.6.0.jar;C:\Users\Basavaraj\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.5\jaxb-runtime-4.0.5.jar;C:\Users\Basavaraj\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\Basavaraj\.m2\repository\org\glassfish\jaxb\txw2\4.0.5\txw2-4.0.5.jar;C:\Users\Basavaraj\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\Basavaraj\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\Basavaraj\.m2\repository\org\antlr\antlr4-runtime\4.13.0\antlr4-runtime-4.13.0.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\data\spring-data-jpa\3.2.5\spring-data-jpa-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\data\spring-data-commons\3.2.5\spring-data-commons-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-orm\6.1.6\spring-orm-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-tx\6.1.6\spring-tx-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-aspects\6.1.6\spring-aspects-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-validation\3.2.5\spring-boot-starter-validation-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.20\tomcat-embed-el-10.1.20.jar;C:\Users\Basavaraj\.m2\repository\org\hibernate\validator\hibernate-validator\8.0.1.Final\hibernate-validator-8.0.1.Final.jar;C:\Users\Basavaraj\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-security\3.2.5\spring-boot-starter-security-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-aop\6.1.6\spring-aop-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\security\spring-security-config\6.2.4\spring-security-config-6.2.4.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\security\spring-security-web\6.2.4\spring-security-web-6.2.4.jar;C:\Users\Basavaraj\.m2\repository\com\mysql\mysql-connector-j\8.3.0\mysql-connector-j-8.3.0.jar;C:\Users\Basavaraj\.m2\repository\com\h2database\h2\2.2.224\h2-2.2.224.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-mail\3.2.5\spring-boot-starter-mail-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-context-support\6.1.6\spring-context-support-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\eclipse\angus\jakarta.mail\2.0.3\jakarta.mail-2.0.3.jar;C:\Users\Basavaraj\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\Basavaraj\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-starter-test\3.2.5\spring-boot-starter-test-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-test\3.2.5\spring-boot-test-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\3.2.5\spring-boot-test-autoconfigure-3.2.5.jar;C:\Users\Basavaraj\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\Basavaraj\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\Basavaraj\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\Basavaraj\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\Basavaraj\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\Basavaraj\.m2\repository\org\assertj\assertj-core\3.24.2\assertj-core-3.24.2.jar;C:\Users\Basavaraj\.m2\repository\org\awaitility\awaitility\4.2.1\awaitility-4.2.1.jar;C:\Users\Basavaraj\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Basavaraj\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\Basavaraj\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\Basavaraj\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Basavaraj\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\Basavaraj\.m2\repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;C:\Users\Basavaraj\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-core\6.1.6\spring-core-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-jcl\6.1.6\spring-jcl-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\spring-test\6.1.6\spring-test-6.1.6.jar;C:\Users\Basavaraj\.m2\repository\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;C:\Users\Basavaraj\.m2\repository\org\mockito\mockito-core\5.14.2\mockito-core-5.14.2.jar;C:\Users\Basavaraj\.m2\repository\net\bytebuddy\byte-buddy\1.14.13\byte-buddy-1.14.13.jar;C:\Users\Basavaraj\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.13\byte-buddy-agent-1.14.13.jar;C:\Users\Basavaraj\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\Basavaraj\.m2\repository\org\mockito\mockito-junit-jupiter\5.14.2\mockito-junit-jupiter-5.14.2.jar;C:\Users\Basavaraj\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Basavaraj\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Basavaraj\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\Basavaraj\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\security\spring-security-test\6.2.4\spring-security-test-6.2.4.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\security\spring-security-core\6.2.4\spring-security-core-6.2.4.jar;C:\Users\Basavaraj\.m2\repository\org\springframework\security\spring-security-crypto\6.2.4\spring-security-crypto-6.2.4.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Basavaraj"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-25.0.2"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Basavaraj\OneDrive\Desktop\Food Delivery"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="C:\Users\Basavaraj\AppData\Local\Temp\surefire993670496362577887\surefirebooter-20260725124812104_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.2+10-LTS-69"/>
+    <property name="user.name" value="Basavaraj"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Basavaraj\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\BASAVA~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.2"/>
+    <property name="user.dir" value="C:\Users\Basavaraj\OneDrive\Desktop\Food Delivery"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="29164"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-25.0.2\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\Basavaraj\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\Basavaraj\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\Java\jdk-25.0.2\bin;C:\Program Files\nodejs\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\Git\cmd;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Basavaraj\AppData\Local\Microsoft\WindowsApps;C:\texlive\2020\bin\win32;C:\Users\Basavaraj\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\Basavaraj\AppData\Local\Programs\Antigravity\bin;C:\Program Files\Apache\Maven\bin;C:\Users\Basavaraj\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Basavaraj\AppData\Roaming\npm;c:\Users\Basavaraj\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25.0.2+10-LTS-69"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="findAllWithSortShouldLoadUserAndOrderItemsForAdminViews" classname="com.fooddelivery.repository.OrderRepositoryTest" time="0.32">
+    <system-out><![CDATA[12:48:12.759 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.fooddelivery.repository.OrderRepositoryTest]: OrderRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+12:48:12.904 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.fooddelivery.FoodDeliveryApplication for test class com.fooddelivery.repository.OrderRepositoryTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-07-25T12:48:13.304+05:30  INFO 29164 --- [           main] c.f.repository.OrderRepositoryTest       : Starting OrderRepositoryTest using Java 25.0.2 with PID 29164 (started by Basavaraj in C:\Users\Basavaraj\OneDrive\Desktop\Food Delivery)
+2026-07-25T12:48:13.306+05:30  INFO 29164 --- [           main] c.f.repository.OrderRepositoryTest       : No active profile set, falling back to 1 default profile: "default"
+2026-07-25T12:48:13.691+05:30  INFO 29164 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-25T12:48:13.772+05:30  INFO 29164 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 74 ms. Found 12 JPA repository interfaces.
+2026-07-25T12:48:13.853+05:30  INFO 29164 --- [           main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-07-25T12:48:14.063+05:30  INFO 29164 --- [           main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:419b5692-1012-4ac8-bff6-540feed1d8d9;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-07-25T12:48:14.313+05:30  INFO 29164 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-25T12:48:14.356+05:30  INFO 29164 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-07-25T12:48:14.383+05:30  INFO 29164 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-07-25T12:48:14.676+05:30  INFO 29164 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-25T12:48:14.745+05:30  WARN 29164 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-25T12:48:15.729+05:30  INFO 29164 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    drop table if exists addresses cascade 
+Hibernate: 
+    drop table if exists admin cascade 
+Hibernate: 
+    drop table if exists cart cascade 
+Hibernate: 
+    drop table if exists categories cascade 
+Hibernate: 
+    drop table if exists coupons cascade 
+Hibernate: 
+    drop table if exists delivery_partners cascade 
+Hibernate: 
+    drop table if exists favorites cascade 
+Hibernate: 
+    drop table if exists food_items cascade 
+Hibernate: 
+    drop table if exists order_items cascade 
+Hibernate: 
+    drop table if exists order_tracking cascade 
+Hibernate: 
+    drop table if exists orders cascade 
+Hibernate: 
+    drop table if exists payments cascade 
+Hibernate: 
+    drop table if exists restaurants cascade 
+Hibernate: 
+    drop table if exists reviews cascade 
+Hibernate: 
+    drop table if exists users cascade 
+Hibernate: 
+    create table addresses (
+        id bigint generated by default as identity,
+        user_id bigint not null,
+        zip_code varchar(20) not null,
+        city varchar(100) not null,
+        state varchar(100) not null,
+        street varchar(255) not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table admin (
+        admin_id bigint generated by default as identity,
+        password varchar(255) not null,
+        username varchar(255) not null unique,
+        primary key (admin_id)
+    )
+Hibernate: 
+    create table cart (
+        quantity integer not null,
+        food_item_id bigint not null,
+        id bigint generated by default as identity,
+        user_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table categories (
+        id bigint generated by default as identity,
+        name varchar(100) not null,
+        description varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table coupons (
+        discount_percentage float(53) not null,
+        is_active BOOLEAN DEFAULT TRUE,
+        max_discount_amount float(53) not null,
+        min_order_amount float(53),
+        id bigint generated by default as identity,
+        code varchar(255) not null unique,
+        primary key (id)
+    )
+Hibernate: 
+    create table delivery_partners (
+        completed_deliveries integer,
+        rating float(53),
+        id bigint generated by default as identity,
+        name varchar(255),
+        phone varchar(255),
+        photo_url varchar(255),
+        vehicle_number varchar(255),
+        vehicle_type varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table favorites (
+        food_item_id bigint not null,
+        id bigint generated by default as identity,
+        user_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table food_items (
+        availability BOOLEAN DEFAULT TRUE,
+        discount_price float(53),
+        is_bestseller BOOLEAN DEFAULT FALSE,
+        is_veg BOOLEAN DEFAULT TRUE,
+        price float(53) not null,
+        rating DOUBLE DEFAULT 0,
+        category_id bigint,
+        id bigint generated by default as identity,
+        restaurant_id bigint,
+        description varchar(255) not null,
+        image_url varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table order_items (
+        price float(53) not null,
+        quantity integer not null,
+        food_item_id bigint not null,
+        id bigint generated by default as identity,
+        order_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table order_tracking (
+        current_lat float(53),
+        current_lng float(53),
+        destination_lat float(53),
+        destination_lng float(53),
+        restaurant_lat float(53),
+        restaurant_lng float(53),
+        delivery_partner_id bigint,
+        estimated_delivery_time timestamp(6),
+        id bigint generated by default as identity,
+        order_id bigint unique,
+        status varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table orders (
+        total_amount float(53) not null,
+        address_id bigint,
+        coupon_id bigint,
+        id bigint generated by default as identity,
+        order_date timestamp(6) not null,
+        restaurant_id bigint,
+        user_id bigint not null,
+        status varchar(50) not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table payments (
+        id bigint generated by default as identity,
+        order_id bigint not null unique,
+        payment_date timestamp(6) not null,
+        payment_method varchar(50) not null,
+        payment_status varchar(50) not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table restaurants (
+        distance DOUBLE DEFAULT 0,
+        is_open BOOLEAN DEFAULT TRUE,
+        rating DOUBLE DEFAULT 0,
+        total_reviews INT DEFAULT 0,
+        id bigint generated by default as identity,
+        closing_time varchar(255),
+        cuisine varchar(255),
+        description TEXT,
+        estimated_delivery_time varchar(255),
+        image_url varchar(255) not null,
+        name varchar(255) not null,
+        opening_time varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table reviews (
+        rating integer not null,
+        food_item_id bigint not null,
+        id bigint generated by default as identity,
+        review_date timestamp(6) not null,
+        user_id bigint not null,
+        comment TEXT,
+        primary key (id)
+    )
+Hibernate: 
+    create table users (
+        created_at timestamp(6) not null,
+        user_id bigint generated by default as identity,
+        email varchar(255) not null unique,
+        full_name varchar(255) not null,
+        password varchar(255) not null,
+        phone_number varchar(255) not null,
+        role varchar(255) not null,
+        status varchar(255) not null,
+        primary key (user_id)
+    )
+Hibernate: 
+    alter table if exists addresses 
+       add constraint FK1fa36y2oqhao3wgg2rw1pi459 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists cart 
+       add constraint FKp71em8ivfyk0amccdvvcawhn4 
+       foreign key (food_item_id) 
+       references food_items
+Hibernate: 
+    alter table if exists cart 
+       add constraint FKg5uhi8vpsuy0lgloxk2h4w5o6 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists favorites 
+       add constraint FKdx63yihucmrl3jx6jmdgj229k 
+       foreign key (food_item_id) 
+       references food_items
+Hibernate: 
+    alter table if exists favorites 
+       add constraint FKk7du8b8ewipawnnpg76d55fus 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists food_items 
+       add constraint FKo8kdgi0mj48avtof8r60nr3mj 
+       foreign key (category_id) 
+       references categories
+Hibernate: 
+    alter table if exists food_items 
+       add constraint FK1f3re9f14rtkoyghyuhx3cv9l 
+       foreign key (restaurant_id) 
+       references restaurants
+Hibernate: 
+    alter table if exists order_items 
+       add constraint FKbmnfj15j0ngros6mbdx7q5c01 
+       foreign key (food_item_id) 
+       references food_items
+Hibernate: 
+    alter table if exists order_items 
+       add constraint FKbioxgbv59vetrxe0ejfubep1w 
+       foreign key (order_id) 
+       references orders
+Hibernate: 
+    alter table if exists order_tracking 
+       add constraint FKf6tpqpg7vatttur023rs4h8vk 
+       foreign key (delivery_partner_id) 
+       references delivery_partners
+Hibernate: 
+    alter table if exists order_tracking 
+       add constraint FKeu0lumcx8bcx6lk035xiklty0 
+       foreign key (order_id) 
+       references orders
+Hibernate: 
+    alter table if exists orders 
+       add constraint FKhlglkvf5i60dv6dn397ethgpt 
+       foreign key (address_id) 
+       references addresses
+Hibernate: 
+    alter table if exists orders 
+       add constraint FKn1d1gkxckw648m2n2d5gx0yx5 
+       foreign key (coupon_id) 
+       references coupons
+Hibernate: 
+    alter table if exists orders 
+       add constraint FK2m9qulf12xm537bku3jnrrbup 
+       foreign key (restaurant_id) 
+       references restaurants
+Hibernate: 
+    alter table if exists orders 
+       add constraint FK32ql8ubntj5uh44ph9659tiih 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists payments 
+       add constraint FK81gagumt0r8y3rmudcgpbk42l 
+       foreign key (order_id) 
+       references orders
+Hibernate: 
+    alter table if exists reviews 
+       add constraint FKg8qdm4qqi01fio5hswpea8jdy 
+       foreign key (food_item_id) 
+       references food_items
+Hibernate: 
+    alter table if exists reviews 
+       add constraint FKcgy7qjc1r99dp117y9en6lxye 
+       foreign key (user_id) 
+       references users
+2026-07-25T12:48:15.811+05:30  INFO 29164 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-25T12:48:16.355+05:30  INFO 29164 --- [           main] c.f.repository.OrderRepositoryTest       : Started OrderRepositoryTest in 3.377 seconds (process running for 4.145)
+Hibernate: 
+    insert 
+    into
+        users
+        (created_at, email, full_name, password, phone_number, role, status, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        categories
+        (description, name, id) 
+    values
+        (?, ?, default)
+Hibernate: 
+    insert 
+    into
+        food_items
+        (availability, category_id, description, discount_price, image_url, is_bestseller, is_veg, name, price, rating, restaurant_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        orders
+        (address_id, coupon_id, order_date, restaurant_id, status, total_amount, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        order_items
+        (food_item_id, order_id, price, quantity, id) 
+    values
+        (?, ?, ?, ?, default)
+Hibernate: 
+    select
+        o1_0.id,
+        o1_0.address_id,
+        o1_0.coupon_id,
+        o1_0.order_date,
+        oi1_0.order_id,
+        oi1_0.id,
+        oi1_0.food_item_id,
+        fi1_0.id,
+        fi1_0.availability,
+        fi1_0.category_id,
+        fi1_0.description,
+        fi1_0.discount_price,
+        fi1_0.image_url,
+        fi1_0.is_bestseller,
+        fi1_0.is_veg,
+        fi1_0.name,
+        fi1_0.price,
+        fi1_0.rating,
+        fi1_0.restaurant_id,
+        oi1_0.price,
+        oi1_0.quantity,
+        o1_0.restaurant_id,
+        o1_0.status,
+        o1_0.total_amount,
+        o1_0.user_id,
+        u1_0.user_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status 
+    from
+        orders o1_0 
+    left join
+        order_items oi1_0 
+            on o1_0.id=oi1_0.order_id 
+    left join
+        food_items fi1_0 
+            on fi1_0.id=oi1_0.food_item_id 
+    join
+        users u1_0 
+            on u1_0.user_id=o1_0.user_id 
+    order by
+        o1_0.order_date desc
+]]></system-out>
+  </testcase>
+  <testcase name="findByUserOrderByOrderDateDescShouldLoadOrderItemsAndFoodItemsForOrderHistory" classname="com.fooddelivery.repository.OrderRepositoryTest" time="0.033">
+    <system-out><![CDATA[Hibernate: 
+    insert 
+    into
+        users
+        (created_at, email, full_name, password, phone_number, role, status, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        categories
+        (description, name, id) 
+    values
+        (?, ?, default)
+Hibernate: 
+    insert 
+    into
+        food_items
+        (availability, category_id, description, discount_price, image_url, is_bestseller, is_veg, name, price, rating, restaurant_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        orders
+        (address_id, coupon_id, order_date, restaurant_id, status, total_amount, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        order_items
+        (food_item_id, order_id, price, quantity, id) 
+    values
+        (?, ?, ?, ?, default)
+Hibernate: 
+    select
+        o1_0.id,
+        o1_0.address_id,
+        o1_0.coupon_id,
+        o1_0.order_date,
+        oi1_0.order_id,
+        oi1_0.id,
+        oi1_0.food_item_id,
+        fi1_0.id,
+        fi1_0.availability,
+        fi1_0.category_id,
+        fi1_0.description,
+        fi1_0.discount_price,
+        fi1_0.image_url,
+        fi1_0.is_bestseller,
+        fi1_0.is_veg,
+        fi1_0.name,
+        fi1_0.price,
+        fi1_0.rating,
+        fi1_0.restaurant_id,
+        oi1_0.price,
+        oi1_0.quantity,
+        o1_0.restaurant_id,
+        o1_0.status,
+        o1_0.total_amount,
+        o1_0.user_id,
+        u1_0.user_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status 
+    from
+        orders o1_0 
+    left join
+        order_items oi1_0 
+            on o1_0.id=oi1_0.order_id 
+    left join
+        food_items fi1_0 
+            on fi1_0.id=oi1_0.food_item_id 
+    join
+        users u1_0 
+            on u1_0.user_id=o1_0.user_id 
+    where
+        o1_0.user_id=? 
+    order by
+        o1_0.order_date desc
+]]></system-out>
+  </testcase>
+  <testcase name="findByIdShouldLoadOrderItemsAndFoodItemsForTrackingView" classname="com.fooddelivery.repository.OrderRepositoryTest" time="0.026">
+    <system-out><![CDATA[Hibernate: 
+    insert 
+    into
+        users
+        (created_at, email, full_name, password, phone_number, role, status, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        categories
+        (description, name, id) 
+    values
+        (?, ?, default)
+Hibernate: 
+    insert 
+    into
+        food_items
+        (availability, category_id, description, discount_price, image_url, is_bestseller, is_veg, name, price, rating, restaurant_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        orders
+        (address_id, coupon_id, order_date, restaurant_id, status, total_amount, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        order_items
+        (food_item_id, order_id, price, quantity, id) 
+    values
+        (?, ?, ?, ?, default)
+Hibernate: 
+    select
+        o1_0.id,
+        o1_0.address_id,
+        o1_0.coupon_id,
+        o1_0.order_date,
+        o1_0.restaurant_id,
+        o1_0.status,
+        o1_0.total_amount,
+        o1_0.user_id,
+        u1_0.user_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        oi1_0.order_id,
+        oi1_0.id,
+        oi1_0.food_item_id,
+        fi1_0.id,
+        fi1_0.availability,
+        fi1_0.category_id,
+        fi1_0.description,
+        fi1_0.discount_price,
+        fi1_0.image_url,
+        fi1_0.is_bestseller,
+        fi1_0.is_veg,
+        fi1_0.name,
+        fi1_0.price,
+        fi1_0.rating,
+        fi1_0.restaurant_id,
+        oi1_0.price,
+        oi1_0.quantity 
+    from
+        orders o1_0 
+    join
+        users u1_0 
+            on u1_0.user_id=o1_0.user_id 
+    left join
+        order_items oi1_0 
+            on o1_0.id=oi1_0.order_id 
+    left join
+        food_items fi1_0 
+            on fi1_0.id=oi1_0.food_item_id 
+    where
+        o1_0.id=?
+]]></system-out>
+  </testcase>
+</testsuite>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | FoodieHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe4e6 45%, #fff7ed 100%);
+        }
+        .auth-card {
+            border: 0;
+            border-radius: 1.25rem;
+            box-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+        }
+    </style>
+</head>
+<body>
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-5 col-md-7">
+            <div class="card auth-card">
+                <div class="card-body p-4 p-lg-5">
+                    <div class="text-center mb-4">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger bg-opacity-10 p-3 mb-3">
+                            <i class="bi bi-shield-lock-fill text-danger fs-3"></i>
+                        </div>
+                        <h2 class="fw-bold mb-1">Admin Access</h2>
+                        <p class="text-muted mb-0">Secure sign-in for FoodieHub operations</p>
+                    </div>
+
+                    <div th:if="${param.error}" class="alert alert-danger">Invalid credentials. Please try again.</div>
+                    <div th:if="${param.logout}" class="alert alert-success">You have been logged out successfully.</div>
+
+                    <form th:action="@{/admin/login}" th:object="${loginDto}" method="post">
+                        <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}" />
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-semibold">Email</label>
+                            <input id="email" class="form-control form-control-lg" type="email" th:field="*{email}" placeholder="admin@foodiehub.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label fw-semibold">Password</label>
+                            <input id="password" class="form-control form-control-lg" type="password" th:field="*{password}" placeholder="Enter password" required>
+                        </div>
+                        <button type="submit" class="btn btn-danger w-100 btn-lg">Sign In</button>
+                    </form>
+
+                    <div class="text-center mt-4 small text-muted">
+                        Access is restricted to authorized administrators only.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

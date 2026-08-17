@@ -1,0 +1,667 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.fooddelivery:food-delivery-app >-----------------
+[INFO] Building food-delivery-app 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.5:run (default-cli) > test-compile @ food-delivery-app >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ food-delivery-app ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 14 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ food-delivery-app ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ food-delivery-app ---
+[INFO] skip non existing resourceDirectory C:\Users\Basavaraj\OneDrive\Desktop\Food Delivery\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ food-delivery-app ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< spring-boot:3.2.5:run (default-cli) < test-compile @ food-delivery-app <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.5:run (default-cli) @ food-delivery-app ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-07-23T14:46:39.554+05:30  INFO 5784 --- [           main] c.fooddelivery.FoodDeliveryApplication   : Starting FoodDeliveryApplication using Java 25.0.2 with PID 5784 (C:\Users\Basavaraj\OneDrive\Desktop\Food Delivery\target\classes started by Basavaraj in C:\Users\Basavaraj\OneDrive\Desktop\Food Delivery)
+2026-07-23T14:46:39.555+05:30  INFO 5784 --- [           main] c.fooddelivery.FoodDeliveryApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-07-23T14:46:40.153+05:30  INFO 5784 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-23T14:46:40.211+05:30  INFO 5784 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 50 ms. Found 6 JPA repository interfaces.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/C:/Users/Basavaraj/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.20/tomcat-embed-core-10.1.20.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+2026-07-23T14:46:40.781+05:30  INFO 5784 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-07-23T14:46:40.791+05:30  INFO 5784 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-23T14:46:40.791+05:30  INFO 5784 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-07-23T14:46:40.849+05:30  INFO 5784 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-07-23T14:46:40.849+05:30  INFO 5784 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1247 ms
+2026-07-23T14:46:40.974+05:30  INFO 5784 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-23T14:46:41.017+05:30  INFO 5784 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-07-23T14:46:41.042+05:30  INFO 5784 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-07-23T14:46:41.235+05:30  INFO 5784 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-23T14:46:41.254+05:30  INFO 5784 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-23T14:46:41.536+05:30  INFO 5784 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:food_delivery_db user=SA
+2026-07-23T14:46:41.539+05:30  INFO 5784 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-23T14:46:41.569+05:30  WARN 5784 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-23T14:46:42.584+05:30  INFO 5784 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: create table addresses (id bigint generated by default as identity, city varchar(100) not null, state varchar(100) not null, street varchar(255) not null, zip_code varchar(20) not null, user_id bigint not null, primary key (id))
+Hibernate: create table admin (id bigint generated by default as identity, password varchar(255) not null, username varchar(255) not null, primary key (id))
+Hibernate: create table cart (id bigint generated by default as identity, quantity integer not null, food_item_id bigint not null, user_id bigint not null, primary key (id))
+Hibernate: create table categories (id bigint generated by default as identity, description varchar(255), name varchar(100) not null, primary key (id))
+Hibernate: create table favorites (id bigint generated by default as identity, food_item_id bigint not null, user_id bigint not null, primary key (id))
+Hibernate: create table food_items (id bigint generated by default as identity, availability BOOLEAN DEFAULT TRUE, description varchar(255) not null, image_url varchar(255) not null, name varchar(255) not null, price float(53) not null, rating DOUBLE DEFAULT 0, category_id bigint, primary key (id))
+Hibernate: create table order_items (id bigint generated by default as identity, price float(53) not null, quantity integer not null, food_item_id bigint not null, order_id bigint not null, primary key (id))
+Hibernate: create table orders (id bigint generated by default as identity, order_date timestamp(6) not null, status varchar(50) not null, total_amount float(53) not null, address_id bigint, user_id bigint not null, primary key (id))
+Hibernate: create table payments (id bigint generated by default as identity, payment_date timestamp(6) not null, payment_method varchar(50) not null, payment_status varchar(50) not null, order_id bigint not null, primary key (id))
+Hibernate: create table reviews (id bigint generated by default as identity, comment TEXT, rating integer not null, review_date timestamp(6) not null, food_item_id bigint not null, user_id bigint not null, primary key (id))
+Hibernate: create table users (id bigint generated by default as identity, email varchar(255) not null, full_name varchar(255) not null, password varchar(255) not null, phone_number varchar(255) not null, primary key (id))
+Hibernate: alter table if exists admin drop constraint if exists UK_gfn44sntic2k93auag97juyij
+Hibernate: alter table if exists admin add constraint UK_gfn44sntic2k93auag97juyij unique (username)
+Hibernate: alter table if exists payments drop constraint if exists UK_8vo36cen604as7etdfwmyjsxt
+Hibernate: alter table if exists payments add constraint UK_8vo36cen604as7etdfwmyjsxt unique (order_id)
+Hibernate: alter table if exists users drop constraint if exists UK_6dotkott2kjsp8vw4d0m25fb7
+Hibernate: alter table if exists users add constraint UK_6dotkott2kjsp8vw4d0m25fb7 unique (email)
+Hibernate: alter table if exists addresses add constraint FK1fa36y2oqhao3wgg2rw1pi459 foreign key (user_id) references users
+Hibernate: alter table if exists cart add constraint FKp71em8ivfyk0amccdvvcawhn4 foreign key (food_item_id) references food_items
+Hibernate: alter table if exists cart add constraint FKg5uhi8vpsuy0lgloxk2h4w5o6 foreign key (user_id) references users
+Hibernate: alter table if exists favorites add constraint FKdx63yihucmrl3jx6jmdgj229k foreign key (food_item_id) references food_items
+Hibernate: alter table if exists favorites add constraint FKk7du8b8ewipawnnpg76d55fus foreign key (user_id) references users
+Hibernate: alter table if exists food_items add constraint FKo8kdgi0mj48avtof8r60nr3mj foreign key (category_id) references categories
+Hibernate: alter table if exists order_items add constraint FKbmnfj15j0ngros6mbdx7q5c01 foreign key (food_item_id) references food_items
+Hibernate: alter table if exists order_items add constraint FKbioxgbv59vetrxe0ejfubep1w foreign key (order_id) references orders
+Hibernate: alter table if exists orders add constraint FKhlglkvf5i60dv6dn397ethgpt foreign key (address_id) references addresses
+Hibernate: alter table if exists orders add constraint FK32ql8ubntj5uh44ph9659tiih foreign key (user_id) references users
+Hibernate: alter table if exists payments add constraint FK81gagumt0r8y3rmudcgpbk42l foreign key (order_id) references orders
+Hibernate: alter table if exists reviews add constraint FKg8qdm4qqi01fio5hswpea8jdy foreign key (food_item_id) references food_items
+Hibernate: alter table if exists reviews add constraint FKcgy7qjc1r99dp117y9en6lxye foreign key (user_id) references users
+2026-07-23T14:46:42.677+05:30  INFO 5784 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-23T14:46:43.038+05:30  WARN 5784 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-23T14:46:43.060+05:30  WARN 5784 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: ba215ec5-17f0-48ea-a89d-685af7f8c470
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-07-23T14:46:43.285+05:30  INFO 5784 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@64dfa1a3, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1f5a1ad4, org.springframework.security.web.context.SecurityContextHolderFilter@35599228, org.springframework.security.web.header.HeaderWriterFilter@2b69ff13, org.springframework.web.filter.CorsFilter@7866ffa, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@15324f25, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7b9f7087, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@25d87313, org.springframework.security.web.access.ExceptionTranslationFilter@267309f7, org.springframework.security.web.access.intercept.AuthorizationFilter@40f77135]
+2026-07-23T14:46:43.492+05:30  INFO 5784 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-07-23T14:46:43.499+05:30  INFO 5784 --- [           main] c.fooddelivery.FoodDeliveryApplication   : Started FoodDeliveryApplication in 4.268 seconds (process running for 4.605)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into categories (description,name,id) values (?,?,default)
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into categories (description,name,id) values (?,?,default)
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into categories (description,name,id) values (?,?,default)
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into categories (description,name,id) values (?,?,default)
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into categories (description,name,id) values (?,?,default)
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into categories (description,name,id) values (?,?,default)
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into categories (description,name,id) values (?,?,default)
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into categories (description,name,id) values (?,?,default)
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into categories (description,name,id) values (?,?,default)
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into categories (description,name,id) values (?,?,default)
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into categories (description,name,id) values (?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where upper(c1_0.name)=upper(?)
+Hibernate: insert into food_items (availability,category_id,description,image_url,name,price,rating,id) values (?,?,?,?,?,?,?,default)
+2026-07-23T14:47:57.930+05:30  INFO 5784 --- [nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-23T14:47:57.930+05:30  INFO 5784 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-23T14:47:57.930+05:30  INFO 5784 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+Hibernate: select u1_0.id from users u1_0 where u1_0.email=? fetch first ? rows only
+Hibernate: insert into users (email,full_name,password,phone_number,id) values (?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.email,u1_0.full_name,u1_0.password,u1_0.phone_number from users u1_0 where u1_0.email=?
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where c1_0.id=?
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where c1_0.id=?
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where c1_0.id=?
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where c1_0.id=?
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where c1_0.id=?
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where c1_0.id=?
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where c1_0.id=?
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where c1_0.id=?
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where c1_0.id=?
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where c1_0.id=?
+Hibernate: select c1_0.id,c1_0.description,c1_0.name from categories c1_0 where c1_0.id=?
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0 where fi1_0.id=?
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: insert into cart (food_item_id,quantity,user_id,id) values (?,?,?,default)
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.city,a1_0.state,a1_0.street,a1_0.user_id,a1_0.zip_code from addresses a1_0 where a1_0.user_id=? order by a1_0.id fetch first ? rows only
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0 where fi1_0.id=?
+Hibernate: insert into orders (address_id,order_date,status,total_amount,user_id,id) values (?,?,?,?,?,default)
+Hibernate: insert into order_items (food_item_id,order_id,price,quantity,id) values (?,?,?,?,default)
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+2026-07-23T14:48:36.133+05:30 ERROR 5784 --- [nio-8080-exec-3] com.fooddelivery.service.EmailService    : Failed to send order confirmation email for order #1: Authentication failed
+
+org.springframework.mail.MailAuthenticationException: Authentication failed
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:402) ~[spring-context-support-6.1.6.jar:6.1.6]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.send(JavaMailSenderImpl.java:350) ~[spring-context-support-6.1.6.jar:6.1.6]
+	at org.springframework.mail.javamail.JavaMailSender.send(JavaMailSender.java:101) ~[spring-context-support-6.1.6.jar:6.1.6]
+	at com.fooddelivery.service.EmailService.sendOrderConfirmation(EmailService.java:96) ~[classes/:na]
+	at com.fooddelivery.service.OrderService.placeOrder(OrderService.java:41) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.1.6.jar:6.1.6]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:392) ~[spring-tx-6.1.6.jar:6.1.6]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720) ~[spring-aop-6.1.6.jar:6.1.6]
+	at com.fooddelivery.service.OrderService$$SpringCGLIB$$0.placeOrder(<generated>) ~[classes/:na]
+	at com.fooddelivery.controller.OrderController.placeOrder(OrderController.java:32) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.20.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.20.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:195) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:230) ~[spring-security-config-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+Caused by: jakarta.mail.AuthenticationFailedException: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-3147e1b6a45sm17682747eec.28 - gsmtp
+
+	at org.eclipse.angus.mail.smtp.SMTPTransport$Authenticator.authenticate(SMTPTransport.java:954) ~[jakarta.mail-2.0.3.jar:na]
+	at org.eclipse.angus.mail.smtp.SMTPTransport.authenticate(SMTPTransport.java:865) ~[jakarta.mail-2.0.3.jar:na]
+	at org.eclipse.angus.mail.smtp.SMTPTransport.protocolConnect(SMTPTransport.java:769) ~[jakarta.mail-2.0.3.jar:na]
+	at jakarta.mail.Service.connect(Service.java:345) ~[jakarta.mail-2.0.3.jar:na]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.connectTransport(JavaMailSenderImpl.java:480) ~[spring-context-support-6.1.6.jar:6.1.6]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:399) ~[spring-context-support-6.1.6.jar:6.1.6]
+	... 107 common frames omitted
+
+Hibernate: delete from cart where id=?
+Hibernate: select o1_0.id,o1_0.address_id,o1_0.order_date,o1_0.status,o1_0.total_amount,o1_0.user_id from orders o1_0 where o1_0.user_id=? order by o1_0.order_date desc
+Hibernate: select oi1_0.order_id,oi1_0.id,oi1_0.food_item_id,oi1_0.price,oi1_0.quantity from order_items oi1_0 where oi1_0.order_id=?
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0 where fi1_0.id=?
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0 where fi1_0.id=?
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: insert into cart (food_item_id,quantity,user_id,id) values (?,?,?,default)
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.city,a1_0.state,a1_0.street,a1_0.user_id,a1_0.zip_code from addresses a1_0 where a1_0.user_id=? order by a1_0.id fetch first ? rows only
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0 where fi1_0.id=?
+Hibernate: insert into orders (address_id,order_date,status,total_amount,user_id,id) values (?,?,?,?,?,default)
+Hibernate: insert into order_items (food_item_id,order_id,price,quantity,id) values (?,?,?,?,default)
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+2026-07-23T14:51:23.501+05:30 ERROR 5784 --- [nio-8080-exec-8] com.fooddelivery.service.EmailService    : Failed to send order confirmation email for order #2: Authentication failed
+
+org.springframework.mail.MailAuthenticationException: Authentication failed
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:402) ~[spring-context-support-6.1.6.jar:6.1.6]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.send(JavaMailSenderImpl.java:350) ~[spring-context-support-6.1.6.jar:6.1.6]
+	at org.springframework.mail.javamail.JavaMailSender.send(JavaMailSender.java:101) ~[spring-context-support-6.1.6.jar:6.1.6]
+	at com.fooddelivery.service.EmailService.sendOrderConfirmation(EmailService.java:96) ~[classes/:na]
+	at com.fooddelivery.service.OrderService.placeOrder(OrderService.java:41) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.1.6.jar:6.1.6]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:392) ~[spring-tx-6.1.6.jar:6.1.6]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720) ~[spring-aop-6.1.6.jar:6.1.6]
+	at com.fooddelivery.service.OrderService$$SpringCGLIB$$0.placeOrder(<generated>) ~[classes/:na]
+	at com.fooddelivery.controller.OrderController.placeOrder(OrderController.java:32) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.20.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.20.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:195) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:230) ~[spring-security-config-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+Caused by: jakarta.mail.AuthenticationFailedException: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-3147dc7d8fbsm19210139eec.10 - gsmtp
+
+	at org.eclipse.angus.mail.smtp.SMTPTransport$Authenticator.authenticate(SMTPTransport.java:954) ~[jakarta.mail-2.0.3.jar:na]
+	at org.eclipse.angus.mail.smtp.SMTPTransport.authenticate(SMTPTransport.java:865) ~[jakarta.mail-2.0.3.jar:na]
+	at org.eclipse.angus.mail.smtp.SMTPTransport.protocolConnect(SMTPTransport.java:769) ~[jakarta.mail-2.0.3.jar:na]
+	at jakarta.mail.Service.connect(Service.java:345) ~[jakarta.mail-2.0.3.jar:na]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.connectTransport(JavaMailSenderImpl.java:480) ~[spring-context-support-6.1.6.jar:6.1.6]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:399) ~[spring-context-support-6.1.6.jar:6.1.6]
+	... 107 common frames omitted
+
+Hibernate: delete from cart where id=?
+Hibernate: select o1_0.id,o1_0.address_id,o1_0.order_date,o1_0.status,o1_0.total_amount,o1_0.user_id from orders o1_0 where o1_0.user_id=? order by o1_0.order_date desc
+Hibernate: select oi1_0.order_id,oi1_0.id,oi1_0.food_item_id,oi1_0.price,oi1_0.quantity from order_items oi1_0 where oi1_0.order_id=?
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0 where fi1_0.id=?
+Hibernate: select oi1_0.order_id,oi1_0.id,oi1_0.food_item_id,oi1_0.price,oi1_0.quantity from order_items oi1_0 where oi1_0.order_id=?
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0 where fi1_0.id=?
+Hibernate: select o1_0.id,o1_0.address_id,o1_0.order_date,o1_0.status,o1_0.total_amount,o1_0.user_id from orders o1_0 where o1_0.user_id=? order by o1_0.order_date desc
+Hibernate: select oi1_0.order_id,oi1_0.id,oi1_0.food_item_id,oi1_0.price,oi1_0.quantity from order_items oi1_0 where oi1_0.order_id=?
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0 where fi1_0.id=?
+Hibernate: select oi1_0.order_id,oi1_0.id,oi1_0.food_item_id,oi1_0.price,oi1_0.quantity from order_items oi1_0 where oi1_0.order_id=?
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0 where fi1_0.id=?
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0 where fi1_0.id=?
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: insert into cart (food_item_id,quantity,user_id,id) values (?,?,?,default)
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.city,a1_0.state,a1_0.street,a1_0.user_id,a1_0.zip_code from addresses a1_0 where a1_0.user_id=? order by a1_0.id fetch first ? rows only
+Hibernate: select fi1_0.id,fi1_0.availability,fi1_0.category_id,fi1_0.description,fi1_0.image_url,fi1_0.name,fi1_0.price,fi1_0.rating from food_items fi1_0 where fi1_0.id=?
+Hibernate: insert into orders (address_id,order_date,status,total_amount,user_id,id) values (?,?,?,?,?,default)
+Hibernate: insert into order_items (food_item_id,order_id,price,quantity,id) values (?,?,?,?,default)
+Hibernate: select ci1_0.id,ci1_0.food_item_id,ci1_0.quantity,ci1_0.user_id from cart ci1_0 where ci1_0.user_id=?
+2026-07-23T15:04:38.334+05:30 ERROR 5784 --- [nio-8080-exec-4] com.fooddelivery.service.EmailService    : Failed to send order confirmation email for order #3: Authentication failed
+
+org.springframework.mail.MailAuthenticationException: Authentication failed
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:402) ~[spring-context-support-6.1.6.jar:6.1.6]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.send(JavaMailSenderImpl.java:350) ~[spring-context-support-6.1.6.jar:6.1.6]
+	at org.springframework.mail.javamail.JavaMailSender.send(JavaMailSender.java:101) ~[spring-context-support-6.1.6.jar:6.1.6]
+	at com.fooddelivery.service.EmailService.sendOrderConfirmation(EmailService.java:96) ~[classes/:na]
+	at com.fooddelivery.service.OrderService.placeOrder(OrderService.java:41) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.1.6.jar:6.1.6]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:392) ~[spring-tx-6.1.6.jar:6.1.6]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768) ~[spring-aop-6.1.6.jar:6.1.6]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720) ~[spring-aop-6.1.6.jar:6.1.6]
+	at com.fooddelivery.service.OrderService$$SpringCGLIB$$0.placeOrder(<generated>) ~[classes/:na]
+	at com.fooddelivery.controller.OrderController.placeOrder(OrderController.java:32) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.20.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.20.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:195) ~[spring-webmvc-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:230) ~[spring-security-config-6.2.4.jar:6.2.4]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.20.jar:10.1.20]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+Caused by: jakarta.mail.AuthenticationFailedException: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-13d130cc5ebsm18616599c88.12 - gsmtp
+
+	at org.eclipse.angus.mail.smtp.SMTPTransport$Authenticator.authenticate(SMTPTransport.java:954) ~[jakarta.mail-2.0.3.jar:na]
+	at org.eclipse.angus.mail.smtp.SMTPTransport.authenticate(SMTPTransport.java:865) ~[jakarta.mail-2.0.3.jar:na]
+	at org.eclipse.angus.mail.smtp.SMTPTransport.protocolConnect(SMTPTransport.java:769) ~[jakarta.mail-2.0.3.jar:na]
+	at jakarta.mail.Service.connect(Service.java:345) ~[jakarta.mail-2.0.3.jar:na]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.connectTransport(JavaMailSenderImpl.java:480) ~[spring-context-support-6.1.6.jar:6.1.6]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:399) ~[spring-context-support-6.1.6.jar:6.1.6]
+	... 107 common frames omitted
+
+Hibernate: delete from cart where id=?
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  34:09 min
+[INFO] Finished at: 2026-07-23T15:20:47+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.5:run (default-cli) on project food-delivery-app: Process terminated with exit code: -1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
